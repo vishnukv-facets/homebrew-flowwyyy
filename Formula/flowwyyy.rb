@@ -7,10 +7,10 @@ class Flowwyyy < Formula
 
   if Hardware::CPU.arm?
     url "https://github.com/vishnukv-facets/flowwyyy/releases/download/v0.1.0-alpha.2/flow-darwin-arm64.tar.gz"
-    sha256 "fa295f3c80f15108a4d22831da1aba2abc8220544702dd2dbcdd771982d4d293"
+    sha256 "d61d868c52beb2142aa5adfdfe97964e9d08383192b7b9e99a6e5318ad96a618"
   else
     url "https://github.com/vishnukv-facets/flowwyyy/releases/download/v0.1.0-alpha.2/flow-darwin-amd64.tar.gz"
-    sha256 "df6bbea48269d9343ba1b974ca0dfad34a8e5a5b1c2387a4826ff0a64c61dee9"
+    sha256 "12e49dbeeca8b33ed428a1b6353d160c022ebc160aad8546371ee5a9e08a76bf"
   end
 
   def install
