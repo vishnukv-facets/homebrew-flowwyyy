@@ -1,19 +1,16 @@
-# Homebrew formula for flowwyyy — flow, with batteries.
-# The installed command is `flow`; the formula is named `flowwyyy` to avoid
-# colliding with homebrew-core's `flow`.
 class Flowwyyy < Formula
   desc "Task and memory layer for Claude Code and Codex (flow, with batteries)"
   homepage "https://github.com/vishnukv-facets/flowwyyy"
-  version "0.1.0-alpha.1"
+  version "0.1.0-alpha.2"
   license "MIT"
   depends_on :macos
 
   if Hardware::CPU.arm?
-    url "https://github.com/vishnukv-facets/flowwyyy/releases/download/v0.1.0-alpha.1/flow-darwin-arm64.tar.gz"
-    sha256 "908b764026738106a203a47921a9639439d010a77bfa69d333097ce7f4f5d87d"
+    url "https://github.com/vishnukv-facets/flowwyyy/releases/download/v0.1.0-alpha.2/flow-darwin-arm64.tar.gz"
+    sha256 "fa295f3c80f15108a4d22831da1aba2abc8220544702dd2dbcdd771982d4d293"
   else
-    url "https://github.com/vishnukv-facets/flowwyyy/releases/download/v0.1.0-alpha.1/flow-darwin-amd64.tar.gz"
-    sha256 "5d41f3b468f6f188e9dffaf139b9a22745c423589f782df7f45237eaf47e189f"
+    url "https://github.com/vishnukv-facets/flowwyyy/releases/download/v0.1.0-alpha.2/flow-darwin-amd64.tar.gz"
+    sha256 "df6bbea48269d9343ba1b974ca0dfad34a8e5a5b1c2387a4826ff0a64c61dee9"
   end
 
   def install
@@ -21,6 +18,6 @@ class Flowwyyy < Formula
   end
 
   test do
-    assert_match "0.1.0-alpha.1", shell_output("#{bin}/flow --version")
+    assert_match "0.1.0-alpha.2", shell_output("#{bin}/flow --version")
   end
 end
