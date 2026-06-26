@@ -1,16 +1,16 @@
 class Flowwyyy < Formula
   desc "Task and memory layer for Claude Code and Codex (flow, with batteries)"
   homepage "https://github.com/vishnukv-facets/flowwyyy"
-  version "0.1.0-alpha.3"
+  version "0.1.0-alpha.4"
   license "MIT"
   depends_on :macos
 
   if Hardware::CPU.arm?
-    url "https://github.com/vishnukv-facets/flowwyyy/releases/download/v0.1.0-alpha.3/flow-darwin-arm64.tar.gz"
-    sha256 "5f16dbce668518c25329ecb1f319987ce58dfa5120b2447d4f1f624370aeb101"
+    url "https://github.com/vishnukv-facets/flowwyyy/releases/download/v0.1.0-alpha.4/flow-darwin-arm64.tar.gz"
+    sha256 "cd9063e893f896025bb8df4a3418830aebc43ae3d1d29359293e1fbaf464466a"
   else
-    url "https://github.com/vishnukv-facets/flowwyyy/releases/download/v0.1.0-alpha.3/flow-darwin-amd64.tar.gz"
-    sha256 "1b928baca85de2c7d6d3d563748328b59bec8b6bd277c5c2406899317572481e"
+    url "https://github.com/vishnukv-facets/flowwyyy/releases/download/v0.1.0-alpha.4/flow-darwin-amd64.tar.gz"
+    sha256 "064cda2948e9afcb540696fb1c1f68038f5fa8719f1b648386408f5b9dcf5b77"
   end
 
   def install
@@ -18,6 +18,6 @@ class Flowwyyy < Formula
   end
 
   test do
-    assert_match "0.1.0-alpha.3", shell_output("#{bin}/flow --version")
+    assert_match "0.1.0-alpha.4", shell_output("#{bin}/flow --version")
   end
 end
